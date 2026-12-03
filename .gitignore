@@ -1,0 +1,18 @@
+# Godot 4+ ignores
+.godot/
+/android/
+
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# PC ignores
+*.stackdump
+
+.DS_Store
+.localized
+__MACOSX/
+
+# Others
+.vscode/*
