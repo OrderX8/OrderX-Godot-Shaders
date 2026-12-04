@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ib7q20ceww1o"]
+
+[ext_resource type="Shader" uid="uid://c4f8eeihwsqs6" path="res://shaders/custom_dissolve_effect/custom_2d_dissolve_effect.gdshader" id="1_5a3nv"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_krgug"]
+frequency = 0.0054
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_s70wm"]
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_krgug")
+
+[resource]
+shader = ExtResource("1_5a3nv")
+shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_s70wm")
+shader_parameter/dissolve_value = 0.4950000235125
+shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
+shader_parameter/dissolve_size = 0.07999999821184
