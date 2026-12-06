@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > This repository is currently in-development so it is missing a lot of things. If you have any suggestions to add anything, don't be afraid to make an issue.
 
-<img alt="Static Badge" src="https://img.shields.io/badge/Current_Godot_Version-v4.7-green"> <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/OrderX8/OrderX-Godot-Shaders?color=green">
+<img alt="Static Badge" src="https://img.shields.io/badge/Current_Godot_Version-v4.7-blue"> <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/orderx8/OrderX-Godot-Shaders?color=green">
 
 A small open-source Godot shader collection made by me (OrderX).
 
