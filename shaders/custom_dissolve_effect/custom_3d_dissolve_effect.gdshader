@@ -1,14 +1,14 @@
 shader_type spatial;
 #include "custom_dissolve_shared.gdshaderinc"
 
-uniform vec4 albedo : source_color;
+uniform vec4 albedo : source_color = vec4(1,1,1,1);
 uniform sampler2D texture_albedo : source_color;
 uniform float emission_amount : hint_range(0,1);
 
 void fragment() {
 	
-	vec4 output = dissolve(texture_albedo, UV, albedo);
-	ALBEDO = output.rgb;
+	vec4 output = dissolve(texture_albedo, UV, COLOR);
+	ALBEDO = output.rgb * albedo.rgb;
 	ALPHA = output.a;
 	
 	//vec4 albedo_tex = texture(texture_albedo, UV);

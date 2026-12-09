@@ -1,30 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://cdwtni1t0h5u3"]
 
-[sub_resource type="Shader" id="Shader_cf8yg"]
-code = "shader_type spatial;
-#include \"custom_dissolve_shared.gdshaderinc\"
-
-// UNFINISHED
-
-uniform vec4 albedo : source_color;
-uniform sampler2D texture_albedo : source_color;
-uniform float emission_amount : hint_range(0,1);
-
-void fragment() {
-	
-	vec4 output = dissolve(texture_albedo, UV, albedo);
-	ALBEDO = output.rgb;
-	ALPHA = output.a;
-	
-	//vec4 albedo_tex = texture(texture_albedo, UV);
-	//ALBEDO = albedo.rgb * albedo_tex.rgb;
-	//
-	//float sample = texture(dissolve_texture, UV).r;
-	//float emission_value = 1.0 - smoothstep(dissolve_value, dissolve_value + dissolve_size, sample);
-	//EMISSION = vec3(emission_value * emission_amount * dissolve_color.rgb);
-	//ALPHA = smoothstep(dissolve_value - dissolve_size, dissolve_value, sample);
-}
-"
+[ext_resource type="Shader" uid="uid://cdtoxmh7bfgbn" path="res://shaders/custom_dissolve_effect/custom_3d_dissolve_effect.gdshader" id="1_k4t08"]
+[ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/icon.svg" id="2_naiiv"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_80fxj"]
 frequency = 0.0184
@@ -38,10 +15,11 @@ seamless = true
 
 [resource]
 render_priority = 0
-shader = SubResource("Shader_cf8yg")
+shader = ExtResource("1_k4t08")
 shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_3chuj")
-shader_parameter/dissolve_value = 0.4230000200925
+shader_parameter/dissolve_value = 0.626000029735
 shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
 shader_parameter/dissolve_size = 0.1999999955296
-shader_parameter/albedo = Color(0, 0, 0, 1)
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/texture_albedo = ExtResource("2_naiiv")
 shader_parameter/emission_amount = 1.0
