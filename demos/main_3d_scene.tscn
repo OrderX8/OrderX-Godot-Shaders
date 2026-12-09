@@ -1,24 +1,12 @@
 [gd_scene format=3 uid="uid://cpkudqrkireux"]
 
-[ext_resource type="Shader" uid="uid://cdtoxmh7bfgbn" path="res://shaders/custom_dissolve_effect/custom_3d_dissolve_effect.gdshader" id="1_7e68o"]
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_3chuj"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_1dfmo"]
-render_priority = 0
-shader = ExtResource("1_7e68o")
-shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_3chuj")
-shader_parameter/dissolve_value = 0.0
-shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
-shader_parameter/dissolve_size = 0.78999998234192
-shader_parameter/albedo = Color(1, 1, 1, 1)
-shader_parameter/emission_amount = 1.0
+[ext_resource type="Material" uid="uid://cdwtni1t0h5u3" path="res://shaders/custom_dissolve_effect/presets/3d_fire_burn.tres" id="1_7e68o"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_em1ee"]
 
 [node name="Scene" type="Node3D" unique_id=1101387623]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=249096911]
-material_overlay = SubResource("ShaderMaterial_1dfmo")
+material_overlay = ExtResource("1_7e68o")
 transparency = 1.0
 mesh = SubResource("SphereMesh_em1ee")

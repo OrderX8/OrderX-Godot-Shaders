@@ -2,7 +2,7 @@ shader_type canvas_item;
 #include "res://shaders/custom_dissolve_effect/custom_dissolve_shared.gdshaderinc"
 
 void fragment() {
-	dissolve(TEXTURE, UV, COLOR);
+	COLOR = dissolve(TEXTURE, UV, COLOR);
 	
 	// Archive:
     //vec4 main_texture = texture(TEXTURE, UV);

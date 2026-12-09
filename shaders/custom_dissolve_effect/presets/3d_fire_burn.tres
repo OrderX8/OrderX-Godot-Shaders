@@ -1,0 +1,47 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cdwtni1t0h5u3"]
+
+[sub_resource type="Shader" id="Shader_cf8yg"]
+code = "shader_type spatial;
+#include \"custom_dissolve_shared.gdshaderinc\"
+
+// UNFINISHED
+
+uniform vec4 albedo : source_color;
+uniform sampler2D texture_albedo : source_color;
+uniform float emission_amount : hint_range(0,1);
+
+void fragment() {
+	
+	vec4 output = dissolve(texture_albedo, UV, albedo);
+	ALBEDO = output.rgb;
+	ALPHA = output.a;
+	
+	//vec4 albedo_tex = texture(texture_albedo, UV);
+	//ALBEDO = albedo.rgb * albedo_tex.rgb;
+	//
+	//float sample = texture(dissolve_texture, UV).r;
+	//float emission_value = 1.0 - smoothstep(dissolve_value, dissolve_value + dissolve_size, sample);
+	//EMISSION = vec3(emission_value * emission_amount * dissolve_color.rgb);
+	//ALPHA = smoothstep(dissolve_value - dissolve_size, dissolve_value, sample);
+}
+"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_80fxj"]
+frequency = 0.0184
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_3chuj"]
+width = 1024
+height = 1024
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_80fxj")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = SubResource("Shader_cf8yg")
+shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_3chuj")
+shader_parameter/dissolve_value = 0.4230000200925
+shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
+shader_parameter/dissolve_size = 0.1999999955296
+shader_parameter/albedo = Color(0, 0, 0, 1)
+shader_parameter/emission_amount = 1.0
