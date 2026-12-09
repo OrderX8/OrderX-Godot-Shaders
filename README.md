@@ -1,13 +1,14 @@
 # OrderX Godot Shader Collection
 
 > [!IMPORTANT]
-> This repository is currently in-development so it is missing a lot of things. If you have any suggestions to add anything, don't be afraid to make an issue.
+> This repository is currently in-development so it will be missing a lot of things. Also note that this is worked on in my freetime so it may end up not being finished at all.
 
 <img alt="Static Badge" src="https://img.shields.io/badge/Current_Godot_Version-v4.7-blue"> <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/orderx8/OrderX-Godot-Shaders?color=green">
 
 A small open-source Godot shader collection made by me (OrderX).
 
-Even though I primarly made this to learn and practice Godot shader code, I hope this can help you with your own shaders! [:
+I primarily made this for myself to learn and practice Godot shader code.\
+However, feel free to fork this and use it anyway you like. I hope it can help you with your own shaders!
 
 ## Guide
 
@@ -22,6 +23,7 @@ OrderX-Godot-Shaders/
 │   └── assets/
 │   └── ... [Assets used for demo scenes]
 ├── shaders/
+│   ├── README.md  [Description file for the shader]
 │   ├── shader_example.gdshader
 │   └── shader_example2_but_uses_folder/    
         [Folders are (usually) used for shaders that have mutiple versions or presets]
@@ -49,6 +51,6 @@ OrderX-Godot-Shaders/
 
 ## Contributing
 
-While this is primarly made by me for practice, contribtions on changes or suggestions are still appreciated! Just make an issue or pull request.
+While this is primarly being worked on by me for practice, contribtions on changes or suggestions are still appreciated! Just make an issue or pull request.
 
 For requests on code changes/additions, try your best to have clean code. Great examples and guidelines can be found in the [Godot Docs](https://docs.godotengine.org/en/stable/) (eg. [GDShader Style Guide](https://docs.godotengine.org/en/stable/tutorials/shaders/shaders_style_guide.html), [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)).
