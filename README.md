@@ -1,5 +1,7 @@
 # OrderX Godot Shader Collection
 
+<img src="./others/icon.svg" alt="Icon" width="30%">
+
 > [!IMPORTANT]
 > This repository is currently in-development so it will be missing a lot of things. Also note that this is worked on in my freetime so it may end up not being finished at all.
 

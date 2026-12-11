@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://csaj1m40t5g2x"]
 
 [ext_resource type="Material" uid="uid://ib7q20ceww1o" path="res://shaders/custom_dissolve_effect/presets/2d_fire_burn.tres" id="1_80fxj"]
-[ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/icon.svg" id="2_s70wm"]
+[ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/test_sprite.svg" id="2_s70wm"]
 
 [node name="Scene" type="Node2D" unique_id=263393444]
 
