@@ -1,25 +1,21 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://cdwtni1t0h5u3"]
 
-[ext_resource type="Shader" uid="uid://cdtoxmh7bfgbn" path="res://shaders/custom_dissolve_effect/custom_3d_dissolve_effect.gdshader" id="1_k4t08"]
-[ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/icon.svg" id="2_naiiv"]
+[ext_resource type="Shader" uid="uid://cdtoxmh7bfgbn" path="res://shaders/custom_dissolve_effect/custom_3d_dissolve_effect.gdshader" id="1_naiiv"]
+[ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/icon.svg" id="2_y3a3y"]
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_80fxj"]
-frequency = 0.0184
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_6j2t6"]
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_3chuj"]
-width = 1024
-height = 1024
-generate_mipmaps = false
-noise = SubResource("FastNoiseLite_80fxj")
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i77hq"]
+noise = SubResource("FastNoiseLite_6j2t6")
 seamless = true
 
 [resource]
 render_priority = 0
-shader = ExtResource("1_k4t08")
-shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_3chuj")
-shader_parameter/dissolve_value = 0.626000029735
-shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
-shader_parameter/dissolve_size = 0.1999999955296
+shader = ExtResource("1_naiiv")
+shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_i77hq")
+shader_parameter/dissolve_value = 0.630000029925
+shader_parameter/dissolve_color = Color(1, 0.64002347, 0.4197653, 1)
+shader_parameter/dissolve_size = 0.05999999865888
 shader_parameter/albedo = Color(1, 1, 1, 1)
-shader_parameter/texture_albedo = ExtResource("2_naiiv")
+shader_parameter/texture_albedo = ExtResource("2_y3a3y")
 shader_parameter/emission_amount = 1.0

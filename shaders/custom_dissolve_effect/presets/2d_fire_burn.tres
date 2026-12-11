@@ -12,6 +12,6 @@ noise = SubResource("FastNoiseLite_krgug")
 [resource]
 shader = ExtResource("1_5a3nv")
 shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_s70wm")
-shader_parameter/dissolve_value = 1.0
+shader_parameter/dissolve_value = 0.494000023465
 shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
-shader_parameter/dissolve_size = 0.07999999821184
+shader_parameter/dissolve_size = 0.05999999865888

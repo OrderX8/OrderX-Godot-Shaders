@@ -6,16 +6,10 @@ uniform sampler2D texture_albedo : source_color;
 uniform float emission_amount : hint_range(0,1);
 
 void fragment() {
-	
-	vec4 output = dissolve(texture_albedo, UV, COLOR);
-	ALBEDO = output.rgb * albedo.rgb;
-	ALPHA = output.a;
-	
-	//vec4 albedo_tex = texture(texture_albedo, UV);
-	//ALBEDO = albedo.rgb * albedo_tex.rgb;
-	//
-	//float sample = texture(dissolve_texture, UV).r;
-	//float emission_value = 1.0 - smoothstep(dissolve_value, dissolve_value + dissolve_size, sample);
-	//EMISSION = vec3(emission_value * emission_amount * dissolve_color.rgb);
-	//ALPHA = smoothstep(dissolve_value - dissolve_size, dissolve_value, sample);
+	vec4 colr;
+	vec3 emis;
+	dissolve(texture_albedo, UV, COLOR, true, emission_amount, colr, emis);
+	ALBEDO = colr.rgb * albedo.rgb;
+	EMISSION = emis;
+	ALPHA = colr.a;
 }
