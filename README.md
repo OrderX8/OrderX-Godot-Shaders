@@ -42,17 +42,18 @@ OrderX-Godot-Shaders/
 
 - **Supported Godot Version**: These shaders are meant to work with the **lastest Godot version** (current version used displayed under title) so some shaders may not work on older versions.
 
-- **Shared Shader Files**: Some shaders (like the `custom dissolve effect` shaders) share a `...shared.gdshaderinc` file which is **neccsary for them to function**.
+- **Shared Shader Files**: Some shaders (like the `custom dissolve effect` shaders) share a `...shared.gdshaderinc` file which is ***neccsary for them to function***.
 
 ## Shaders
 
-### In-Development
-
-- Custom Dissolve Effect (for 2D and 3D)
+- [Custom Dissolve Effect](shaders/custom_dissolve_effect/README.md) (for 2D and 3D)
     - Presets: Fire Burn
+
+> [!NOTE]
+> To see what shaders are being worked on [look through the issues with the `shader progress` tag](https://github.com/OrderX8/OrderX-Godot-Shaders/issues?q=is%3Aissue+state%3Aopen+label%3Ashader-progress)
 
 ## Contributing
 
 While this is primarly being worked on by me for practice, contributions on changes or suggestions are still appreciated! Just make an issue or pull request.
 
-For requests on code changes/additions, try your best to have clean code. Great examples and guidelines can be found in the [Godot Docs](https://docs.godotengine.org/en/stable/) (eg. [GDShader Style Guide](https://docs.godotengine.org/en/stable/tutorials/shaders/shaders_style_guide.html), [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)).
+For pull requests on code changes/additions, try your best to have clean code. Great examples and guidelines can be found in the [Godot Docs](https://docs.godotengine.org/en/stable/) (eg. [GDShader Style Guide](https://docs.godotengine.org/en/stable/tutorials/shaders/shaders_style_guide.html), [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)).
