@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cd562wocd27qk"
+path="res://.godot/imported/simple_datamosh.glsl-1299bd6976eef79e5353eb1530856f6a.res"
+
+[deps]
+
+source_file="res://shaders/simple_datamosh/simple_datamosh.glsl"
+dest_files=["res://.godot/imported/simple_datamosh.glsl-1299bd6976eef79e5353eb1530856f6a.res"]
+
+[params]
+
