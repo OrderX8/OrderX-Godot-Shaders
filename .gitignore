@@ -16,3 +16,6 @@ __MACOSX/
 
 # Others
 .vscode/*
+
+# Local Assets (not apart of offical repository)
+local/
