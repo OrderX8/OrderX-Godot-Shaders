@@ -2,6 +2,14 @@
 
 [ext_resource type="Shader" uid="uid://c4f8eeihwsqs6" path="res://shaders/custom_dissolve_effect/custom_2d_dissolve_effect.gdshader" id="1_5a3nv"]
 
+[sub_resource type="Gradient" id="Gradient_5a3nv"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.063025214, 0.3277311)
+colors = PackedColorArray(0, 0, 0, 1, 0.99215686, 0.48235294, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_80fxj"]
+gradient = SubResource("Gradient_5a3nv")
+
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_krgug"]
 frequency = 0.0054
 
@@ -12,6 +20,9 @@ noise = SubResource("FastNoiseLite_krgug")
 [resource]
 shader = ExtResource("1_5a3nv")
 shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_s70wm")
-shader_parameter/dissolve_value = 0.494000023465
-shader_parameter/dissolve_color = Color(1, 0.5, 0.1, 1)
-shader_parameter/dissolve_size = 0.05999999865888
+shader_parameter/dissolve_value = 0.49200002337
+shader_parameter/dissolve_color = Color(0.99395376, 0.48360485, 0, 1)
+shader_parameter/dissolve_size = 0.07999999821184
+shader_parameter/use_gradient = true
+shader_parameter/dissolve_color_gradient = SubResource("GradientTexture1D_80fxj")
+shader_parameter/gradient_offset = 0.11400005291500004

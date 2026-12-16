@@ -3,19 +3,28 @@
 [ext_resource type="Shader" uid="uid://cdtoxmh7bfgbn" path="res://shaders/custom_dissolve_effect/custom_3d_dissolve_effect.gdshader" id="1_naiiv"]
 [ext_resource type="Texture2D" uid="uid://jbqh2vplgk0" path="res://others/test_sprite.svg" id="2_y3a3y"]
 
+[sub_resource type="Gradient" id="Gradient_naiiv"]
+colors = PackedColorArray(1, 0.5019608, 0.101960786, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_naiiv"]
+gradient = SubResource("Gradient_naiiv")
+
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_6j2t6"]
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i77hq"]
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5a3nv"]
 noise = SubResource("FastNoiseLite_6j2t6")
 seamless = true
 
 [resource]
 render_priority = 0
 shader = ExtResource("1_naiiv")
-shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_i77hq")
-shader_parameter/dissolve_value = 0.630000029925
-shader_parameter/dissolve_color = Color(1, 0.64002347, 0.4197653, 1)
-shader_parameter/dissolve_size = 0.05999999865888
+shader_parameter/dissolve_texture = SubResource("NoiseTexture2D_5a3nv")
+shader_parameter/dissolve_value = 0.614000029165
+shader_parameter/dissolve_color = Color(1, 0.5019608, 0.101960786, 1)
+shader_parameter/dissolve_size = 0.06999999843536
+shader_parameter/use_gradient = true
+shader_parameter/dissolve_color_gradient = SubResource("GradientTexture1D_naiiv")
+shader_parameter/gradient_offset = 0.018
 shader_parameter/albedo = Color(1, 1, 1, 1)
 shader_parameter/texture_albedo = ExtResource("2_y3a3y")
-shader_parameter/emission_amount = 1.0
+shader_parameter/emission_amount = 0.0
