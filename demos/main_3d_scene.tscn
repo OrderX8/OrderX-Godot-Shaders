@@ -2,12 +2,44 @@
 
 [ext_resource type="Material" uid="uid://cdwtni1t0h5u3" path="res://shaders/custom_dissolve_effect/presets/3d_fire_burn.tres" id="1_7e68o"]
 
+[sub_resource type="PlaneMesh" id="PlaneMesh_naiiv"]
+size = Vector2(10, 10)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7e68o"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ybufn"]
+sky_material = SubResource("ProceduralSkyMaterial_7e68o")
+
+[sub_resource type="Environment" id="Environment_4fjv1"]
+background_mode = 2
+sky = SubResource("Sky_ybufn")
+glow_enabled = true
+
 [sub_resource type="SphereMesh" id="SphereMesh_em1ee"]
 
 [node name="Scene" type="Node3D" unique_id=1101387623]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=249096911]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001142323, -0.0016278177, 0.0008831024)
+[node name="||Platforms||" type="Node3D" parent="." unique_id=1858335598]
+
+[node name="Floor" type="MeshInstance3D" parent="||Platforms||" unique_id=559791615]
+mesh = SubResource("PlaneMesh_naiiv")
+
+[node name="||Others||" type="Node3D" parent="." unique_id=259603973]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="||Others||" unique_id=38328577]
+environment = SubResource("Environment_4fjv1")
+
+[node name="Sun" type="DirectionalLight3D" parent="||Others||" unique_id=1726598282]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Custom Dissolve Effect" type="Node3D" parent="." unique_id=2028474087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+
+[node name="Sphere" type="MeshInstance3D" parent="Custom Dissolve Effect" unique_id=249096911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.862, 0.001)
 material_override = ExtResource("1_7e68o")
 transparency = 1.0
 mesh = SubResource("SphereMesh_em1ee")

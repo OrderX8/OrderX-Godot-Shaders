@@ -5,8 +5,11 @@
 
 [node name="Scene" type="Node2D" unique_id=263393444]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=686981355]
-material = ExtResource("1_80fxj")
+[node name="Custom Dissolve Effect" type="Node2D" parent="." unique_id=1259646503]
 position = Vector2(49.999996, 53)
 scale = Vector2(0.46521437, 0.46521437)
+
+[node name="Sprite2D" type="Sprite2D" parent="Custom Dissolve Effect" unique_id=686981355]
+material = ExtResource("1_80fxj")
+scale = Vector2(1.0000001, 1.0000001)
 texture = ExtResource("2_s70wm")
